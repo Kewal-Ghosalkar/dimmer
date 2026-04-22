@@ -5,7 +5,7 @@
 - Using generic components is possible but check 'hardware/PCB/Design' for a full parts list
 
 ## Step 2: Soldering
-![Complete soldered PCB](images/soldered_pcb.png)
+![Complete soldered PCB](images/soldered_pcb.jpeg)
 
 - **Ignore** the 10uF capacitor placed between VDD and the OUT pin
 - Standard THT soldering tips apply
